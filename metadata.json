@@ -1,0 +1,6 @@
+{
+  "name": "КрільПрес — Кролівництво від А до Я",
+  "description": "Генератор експертних карток-підказок про кролівництво від А до Я на HTML5 Canvas із готовими текстами дописів для Instagram, Facebook та Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
